@@ -1,0 +1,183 @@
+*,
+::before,
+::after {
+  box-sizing: border-box;
+  border: 0 solid;
+}
+
+body {
+  color: #333;
+}
+
+div {
+  display: block;
+}
+
+.heavier {
+  margin-left: -10px;
+}
+
+li {
+  margin-top: 0;
+}
+
+h4.players-birthday {
+  width: 200px;
+  font-size: 16px;
+  display: flex;
+  margin-left: -38px;
+}
+
+h4.players-Short {
+  width: 200px;
+  font-size: 16px;
+  display: flex;
+  /* margin-left: -38px; */
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  border-style: solid;
+}
+
+.noSalaryFound {
+  width: 200px;
+  margin-left: -30px;
+}
+
+.player-photo {
+  width: 285.83px;
+  height: 208.87px;
+  margin: 96px 28.5859px 0px;
+  display: block;
+}
+
+.player-vitals {
+  width: 686px;
+  height: 304.87px;
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.player-bio {
+  width: 225.37px;
+  height: 116px;
+  display: flex;
+  flex-direction: column;
+  color: #fff;
+}
+
+p {
+  display: block;
+  margin-block-start: 1em;
+  margin-block-end: 1em;
+  margin-inline-start: 0px;
+  margin-inline-end: 0px;
+}
+
+.player-header-summary {
+  width: 225.37px;
+  height: 20px;
+  font: 16px Roboto, Arial, sans-serif;
+  color: #fff;
+}
+
+.player-header-name {
+  height: 48px;
+  font: 60px "Knockout Wide", sans-serif;
+  color: #ffffff;
+  font-weight: 400;
+  text-transform: uppercase;
+  margin: 0;
+  padding: 0;
+  width: max-content;
+}
+
+.player-photo {
+  width: 285.83px;
+  height: 208.87px;
+  margin: 96px 28.5859px 0px;
+  display: block;
+}
+
+.player-header-number {
+  width: 225.37px;
+  height: 20px;
+  font: 16px Roboto, Arial, sans-serif;
+  color: #fff;
+  margin-top: 60px;
+}
+
+.player-header {
+  width: 1360px;
+  height: 350px;
+  padding: 0 80px;
+  display: flex;
+  background-color: black;
+  margin-top: 40px;
+}
+
+.player-info {
+  width: 153.35px;
+  color: #ffffff;
+  font: 12px Roboto, Arial, sans-serif;
+  font-weight: 400;
+  line-height: 1.25;
+}
+
+.player-details {
+  width: 1189px;
+  height: 119px;
+  padding: 0 80px;
+  position: relative;
+  color: #fff;
+  margin-top: -35px;
+}
+
+.player-data {
+  width: 932px;
+  height: 119px;
+  padding: 0 80px;
+  position: relative;
+  color: #fff;
+  margin-top: 70px;
+  border-bottom: 1px solid gray;
+  display: inline-block;
+}
+
+.players-birthcountry {
+  width: 300px;
+  flex-wrap: nowrap;
+  margin-left: -40px;
+}
+
+.player-vitals ul {
+  font-size: 1.145rem;
+  font-family: "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+  line-height: 1.2;
+  float: left;
+  list-style-type: none;
+  border-right: 1px solid #ffffff;
+  margin-left: 1px;
+}
+
+.players-college-long {
+  flex-wrap: nowrap;
+  width: 200px;
+  margin-left: -40px;
+}
+
+.players-college {
+  flex-wrap: nowrap;
+}
+
+.player-header-number a {
+  color: #fff;
+}
+
+.players-weight {
+  width: max-content;
+}
